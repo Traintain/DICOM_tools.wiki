@@ -64,3 +64,7 @@ And in Windows with
 `setx nnUNet_results "D:\jm.rivera\nnUnet_data\nnUNet_results"`
 
 After setting this restart the console or VisualStudioCode.
+
+# Prepare the data
+nnUnet can manage different formats. We will work with DICOM and JPEG files, that we will convert into NIfTI volumes. You can use the AISD to nnUnet data format notebook to achieve this.
+
