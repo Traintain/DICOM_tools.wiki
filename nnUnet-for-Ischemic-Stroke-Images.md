@@ -20,6 +20,7 @@ Once installed and configured, create a new virtual environment and activate it.
 
 ## GPU driver check
 Check that the NVIDIA driver is working properly
+
 `nvidia-smi`
 
 ## Install libraries
@@ -67,4 +68,18 @@ After setting this restart the console or VisualStudioCode.
 
 # Prepare the data
 nnUnet can manage different formats. We will work with DICOM and JPEG files, that we will convert into NIfTI volumes. You can use the AISD to nnUnet data format notebook to achieve this.
+
+`nnUNetv2_plan_and_preprocess -d 001 --verify_dataset_integrity`
+
+Once the dataset is preprocessed, the plans will be available in the nnUNet_preprocessed folder. Now, to train the nnUnet execute the training.
+
+`nnUNetv2_train Dataset001_AISD 3d_fullres 0`
+
+it is recommended to run it using tmux on Linux or a process in PowerShell (Windows):
+
+`Start-Process -NoNewWindow -FilePath ".\stroke_venv\Scripts\nnUNetv2_train.exe" `
+
+`>> -ArgumentList "Dataset001_AISD 3d_fullres 0" `
+
+If the trianing stops midway, it can be resumed with the `--c` flag
 
