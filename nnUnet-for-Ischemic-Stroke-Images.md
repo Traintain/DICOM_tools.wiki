@@ -81,5 +81,9 @@ it is recommended to run it using tmux on Linux or a process in PowerShell (Wind
 
 `>> -ArgumentList "Dataset001_AISD 3d_fullres 0" `
 
+`>> -RedirectStandardOutput "./fold0_out.txt" `
+
+`>> -RedirectStandardError "./fold0_err.txt"`
+
 If the trianing stops midway, it can be resumed with the `--c` flag
 
