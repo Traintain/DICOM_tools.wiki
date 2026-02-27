@@ -87,3 +87,7 @@ it is recommended to run it using tmux on Linux or a process in PowerShell (Wind
 
 If the trianing stops midway, it can be resumed with the `--c` flag
 
+Also, in order to use the Residual Encoder modules instead of the CNN add the `-pl nnUNetPlannerResEncL` (in this case L is used for a 24 GiB GPU).
+
+`nnUNetv2_plan_experiment -d 001 -pl nnUNetPlannerResEncL -overwrite_plans_name nnUNetResEnc`
+
